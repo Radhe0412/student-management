@@ -8,7 +8,7 @@ cursor = conn.cursor()
 # Create table
 cursor.execute("""
 CREATE TABLE IF NOT EXISTS students (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    id INTEGER PRIMARY KEY,
     name TEXT,
     age INTEGER,
     grade TEXT
